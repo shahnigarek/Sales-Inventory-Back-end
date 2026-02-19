@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kazim\\Desktop\\drafts\\sales inventory web back\\InventoryManagementAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{522E4018-76E1-A533-FB33-1862BA769EA9}|InventoryManagementAPI\\InventoryManagementAPI.csproj|c:\\users\\kazim\\desktop\\drafts\\sales inventory web back\\inventorymanagementapi\\inventorymanagementapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{522E4018-76E1-A533-FB33-1862BA769EA9}|InventoryManagementAPI\\InventoryManagementAPI.csproj|solutionrelative:inventorymanagementapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522E4018-76E1-A533-FB33-1862BA769EA9}|InventoryManagementAPI\\InventoryManagementAPI.csproj|c:\\users\\kazim\\desktop\\drafts\\sales inventory web back\\inventorymanagementapi\\inventorymanagementapi\\inventorymanagementapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{522E4018-76E1-A533-FB33-1862BA769EA9}|InventoryManagementAPI\\InventoryManagementAPI.csproj|solutionrelative:inventorymanagementapi\\inventorymanagementapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522E4018-76E1-A533-FB33-1862BA769EA9}|InventoryManagementAPI\\InventoryManagementAPI.csproj|c:\\users\\kazim\\desktop\\drafts\\sales inventory web back\\inventorymanagementapi\\inventorymanagementapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522E4018-76E1-A533-FB33-1862BA769EA9}|InventoryManagementAPI\\InventoryManagementAPI.csproj|solutionrelative:inventorymanagementapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522E4018-76E1-A533-FB33-1862BA769EA9}|InventoryManagementAPI\\InventoryManagementAPI.csproj|c:\\users\\kazim\\desktop\\drafts\\sales inventory web back\\inventorymanagementapi\\inventorymanagementapi\\migrations\\20251208153609_addrestockedbyusernavigation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522E4018-76E1-A533-FB33-1862BA769EA9}|InventoryManagementAPI\\InventoryManagementAPI.csproj|solutionrelative:inventorymanagementapi\\migrations\\20251208153609_addrestockedbyusernavigation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522E4018-76E1-A533-FB33-1862BA769EA9}|InventoryManagementAPI\\InventoryManagementAPI.csproj|c:\\users\\kazim\\desktop\\drafts\\sales inventory web back\\inventorymanagementapi\\inventorymanagementapi\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522E4018-76E1-A533-FB33-1862BA769EA9}|InventoryManagementAPI\\InventoryManagementAPI.csproj|solutionrelative:inventorymanagementapi\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522E4018-76E1-A533-FB33-1862BA769EA9}|InventoryManagementAPI\\InventoryManagementAPI.csproj|c:\\users\\kazim\\desktop\\drafts\\sales inventory web back\\inventorymanagementapi\\inventorymanagementapi\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522E4018-76E1-A533-FB33-1862BA769EA9}|InventoryManagementAPI\\InventoryManagementAPI.csproj|solutionrelative:inventorymanagementapi\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522E4018-76E1-A533-FB33-1862BA769EA9}|InventoryManagementAPI\\InventoryManagementAPI.csproj|c:\\users\\kazim\\desktop\\drafts\\sales inventory web back\\inventorymanagementapi\\inventorymanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522E4018-76E1-A533-FB33-1862BA769EA9}|InventoryManagementAPI\\InventoryManagementAPI.csproj|solutionrelative:inventorymanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:8:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\kazim\\Desktop\\drafts\\sales inventory web back\\InventoryManagementAPI\\InventoryManagementAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "InventoryManagementAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\kazim\\Desktop\\drafts\\sales inventory web back\\InventoryManagementAPI\\InventoryManagementAPI\\appsettings.json",
+              "RelativeToolTip": "InventoryManagementAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-19T13:02:43.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InventoryManagementAPI.http",
+              "DocumentMoniker": "C:\\Users\\kazim\\Desktop\\drafts\\sales inventory web back\\InventoryManagementAPI\\InventoryManagementAPI\\InventoryManagementAPI.http",
+              "RelativeDocumentMoniker": "InventoryManagementAPI\\InventoryManagementAPI.http",
+              "ToolTip": "C:\\Users\\kazim\\Desktop\\drafts\\sales inventory web back\\InventoryManagementAPI\\InventoryManagementAPI\\InventoryManagementAPI.http",
+              "RelativeToolTip": "InventoryManagementAPI\\InventoryManagementAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-02-19T13:02:38.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\kazim\\Desktop\\drafts\\sales inventory web back\\InventoryManagementAPI\\InventoryManagementAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "InventoryManagementAPI\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\kazim\\Desktop\\drafts\\sales inventory web back\\InventoryManagementAPI\\InventoryManagementAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "InventoryManagementAPI\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T13:02:29.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20251208153609_AddRestockedByUserNavigation.cs",
+              "DocumentMoniker": "C:\\Users\\kazim\\Desktop\\drafts\\sales inventory web back\\InventoryManagementAPI\\InventoryManagementAPI\\Migrations\\20251208153609_AddRestockedByUserNavigation.cs",
+              "RelativeDocumentMoniker": "InventoryManagementAPI\\Migrations\\20251208153609_AddRestockedByUserNavigation.cs",
+              "ToolTip": "C:\\Users\\kazim\\Desktop\\drafts\\sales inventory web back\\InventoryManagementAPI\\InventoryManagementAPI\\Migrations\\20251208153609_AddRestockedByUserNavigation.cs",
+              "RelativeToolTip": "InventoryManagementAPI\\Migrations\\20251208153609_AddRestockedByUserNavigation.cs",
+              "ViewState": "AgIAAOkAAAAAAAAAAAAWwPYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T13:02:08.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\kazim\\Desktop\\drafts\\sales inventory web back\\InventoryManagementAPI\\InventoryManagementAPI\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "InventoryManagementAPI\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\kazim\\Desktop\\drafts\\sales inventory web back\\InventoryManagementAPI\\InventoryManagementAPI\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "InventoryManagementAPI\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAJQBAAAAAAAAAAAWwJ8BAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T13:01:51.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "C:\\Users\\kazim\\Desktop\\drafts\\sales inventory web back\\InventoryManagementAPI\\InventoryManagementAPI\\Services\\ReportService.cs",
+              "RelativeDocumentMoniker": "InventoryManagementAPI\\Services\\ReportService.cs",
+              "ToolTip": "C:\\Users\\kazim\\Desktop\\drafts\\sales inventory web back\\InventoryManagementAPI\\InventoryManagementAPI\\Services\\ReportService.cs",
+              "RelativeToolTip": "InventoryManagementAPI\\Services\\ReportService.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T13:01:40.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kazim\\Desktop\\drafts\\sales inventory web back\\InventoryManagementAPI\\InventoryManagementAPI\\Program.cs",
+              "RelativeDocumentMoniker": "InventoryManagementAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\kazim\\Desktop\\drafts\\sales inventory web back\\InventoryManagementAPI\\InventoryManagementAPI\\Program.cs",
+              "RelativeToolTip": "InventoryManagementAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T19:01:46.533Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

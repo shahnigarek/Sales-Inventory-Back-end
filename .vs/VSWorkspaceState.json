@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\InventoryManagementAPI",
+    "\\InventoryManagementAPI\\InventoryManagementAPI",
+    "\\InventoryManagementAPI\\InventoryManagementAPI\\Controllers",
+    "\\InventoryManagementAPI\\InventoryManagementAPI\\Services"
+  ],
+  "SelectedNode": "\\InventoryManagementAPI\\InventoryManagementAPI\\Program.cs",
+  "PreviewInSolutionExplorer": false
+}
